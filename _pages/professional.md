@@ -40,6 +40,7 @@ author_profile: true
 
 ## Program Committee Member (TPC):
 
+* ACM/IEEE ISCA 2027
 * IEEE HPCA 2027
 * IJCAI 2027
 * MLSys 2027
